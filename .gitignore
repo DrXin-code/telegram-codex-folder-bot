@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+bot.log
+launchd.out.log
+launchd.err.log
+audit.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+data/
+totp_qr.png
+totp_uri.txt
